@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexChange · Këmbim Valutor</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="content-wrap">
+
+    <nav>
+      <a href="#" class="nav-logo">Nex<span>Change</span></a>
+      <ul class="nav-links">
+        <li><a href="#" class="active">Këmbim</a></li>
+        <li><a href="#">Kurset</a></li>
+        <li><a href="#">Historiku</a></li>
+        <li><a href="#">Analizë</a></li>
+      </ul>
+      <div class="nav-badge">● LIVE</div>
+    </nav>
+
+    <div class="ticker-wrap">
+      <div class="ticker-track" id="ticker"></div>
+    </div>
+
+    <main>
+      <div class="container-xxl">
+ 
+        <div class="row align-items-center g-5 mb-5">
+          <div class="col-lg-5 fade-up">
+            <div class="hero-tag">Platforma #1 në Shqipëri</div>
+            <h1>KURS<br>VALUTOR<br><span class="accent">LIVE</span></h1>
+            <p class="hero-sub">Konvertoni çdo monedhë në kohë reale. Kurset e freskëta çdo minutë nga tregjet globale.
+            </p>
+          </div>
+
+          <div class="col-lg-7 fade-up delay-2">
+            <div class="exchange-card">
+              <div class="card-title">⇄ Konvertuesi i Monedhave</div>
+
+              
+              <div class="currency-field">
+                <div class="field-label">Shuma</div>
+                <div class="field-row">
+                  <input class="currency-input" type="number" id="amountFrom" value="1000" placeholder="0.00" />
+                  <select class="currency-select" id="currencyFrom">
+                    <option value="EUR">🇪🇺 EUR</option>
+                    <option value="USD">🇺🇸 USD</option>
+                    <option value="GBP">🇬🇧 GBP</option>
+                    <option value="CHF">🇨🇭 CHF</option>
+                    <option value="ALL" selected>🇦🇱 ALL</option>
+                    <option value="TRY">🇹🇷 TRY</option>
+                    <option value="JPY">🇯🇵 JPY</option>
+                    <option value="CAD">🇨🇦 CAD</option>
+                    <option value="AUD">🇦🇺 AUD</option>
+                  </select>
+                </div>
+              </div>
+
+              
+              <div class="swap-wrap">
+                <div class="swap-line"></div>
+                <button class="swap-btn" id="swapBtn" title="Ndrysho">⇅</button>
+                <div class="swap-line"></div>
+              </div>
+
+              
+              <div class="currency-field">
+                <div class="field-label">Konvertohet në</div>
+                <div class="field-row">
+                  <input class="currency-input" type="number" id="amountTo" placeholder="0.00" readonly />
+                  <select class="currency-select" id="currencyTo">
+                    <option value="EUR" selected>🇪🇺 EUR</option>
+                    <option value="USD">🇺🇸 USD</option>
+                    <option value="GBP">🇬🇧 GBP</option>
+                    <option value="CHF">🇨🇭 CHF</option>
+                    <option value="ALL">🇦🇱 ALL</option>
+                    <option value="TRY">🇹🇷 TRY</option>
+                    <option value="JPY">🇯🇵 JPY</option>
+                    <option value="CAD">🇨🇦 CAD</option>
+                    <option value="AUD">🇦🇺 AUD</option>
+                  </select>
+                </div>
+              </div>
+
+              
+              <div class="result-box" id="resultBox">
+                <div>
+                  <div class="result-label">Rezultati</div>
+                  <div class="result-value" id="resultValue">— —</div>
+                </div>
+                <div style="text-align:right">
+                  <div class="result-label">Kursi aktual</div>
+                  <div class="result-rate" id="rateInfo">Klikoni Konverto</div>
+                </div>
+              </div>
+
+              <button class="btn-convert" id="convertBtn">Konverto Tani</button>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="row g-3 mb-5">
+          <div class="col-6 col-md-3 fade-up delay-1">
+            <div class="stat-card">
+              <div class="stat-icon">💱</div>
+              <div class="stat-num">180+</div>
+              <div class="stat-label">Monedha të disponueshme</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3 fade-up delay-2">
+            <div class="stat-card">
+              <div class="stat-icon">⚡</div>
+              <div class="stat-num">60s</div>
+              <div class="stat-label">Rifreskim i kurseve</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3 fade-up delay-3">
+            <div class="stat-card">
+              <div class="stat-icon">🔒</div>
+              <div class="stat-num">SSL</div>
+              <div class="stat-label">E sigurt 256-bit</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3 fade-up delay-4">
+            <div class="stat-card">
+              <div class="stat-icon">🌍</div>
+              <div class="stat-num">24/7</div>
+              <div class="stat-label">Mbulim global</div>
+            </div>
+          </div>
+        </div> 
+
+        
+        <div class="rates-card fade-up">
+          <div class="rates-header">
+            <h3>Kurset e Sotme</h3>
+            <span class="live-badge">● Live</span>
+          </div>
+          <div class="table-responsive">
+            <table class="rates-table" id="ratesTable">
+              <thead>
+                <tr>
+                  <th>Monedha</th>
+                  <th>Kursi (ndaj ALL)</th>
+                  <th>Ndryshimi 24h</th>
+                  <th>Tendenca</th>
+                  <th>Përditësuar</th>
+                </tr>
+              </thead>
+              <tbody id="ratesBody"></tbody>
+            </table>
+          </div>
+        </div> 
+
+      </div>
+    </main>
+
+    <footer>
+      Të gjitha kurset janë indikative. Ndërtuar  nga <span>NexChange</span> · 2026
+    </footer>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js">
+
+
+  </script>
+</body>
+
+</html>
